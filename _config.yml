@@ -1,0 +1,28 @@
+remote_theme: simplonco/simplonline-ressources-jekyll-theme
+
+title: "Sécuriser l'Accès Externe à une Ressource Interne avec une DMZ"
+description: "Comprends le rôle d'une DMZ dans la sécurité réseau et définis les règles de pare-feu pour rendre un service interne accessible depuis l'extérieur de façon sécurisée."
+github_org: simplonco
+lang: fr
+
+show_toc: true
+
+readme_index:
+  with_frontmatter: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-remote-theme
+  - jekyll-stepper
